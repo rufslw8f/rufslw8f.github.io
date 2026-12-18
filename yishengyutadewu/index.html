@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>医生与他的五个护士_白榆诊所护理团队故事_医生与他的五个护士日常</title>
+<meta name="description" content="白榆诊所讲述医生与他的五个护士的协作故事：五位护士分工配合，从术前准备、术中配合到术后随访，呈现有温度的诊所护理日常。">
+<meta name="keywords" content="医生与他的五个护士,护理团队,诊所故事,护士日常,医疗协作">
+<meta name="theme-color" content="#1f6f6b">
+<link rel="canonical" href="https://www.baiyu-clinic.example/doctor-five-nurses">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "白榆诊所 · 医生与他的五个护士",
+  "url": "https://www.baiyu-clinic.example/doctor-five-nurses",
+  "description": "白榆诊所医生与他的五个护士的护理团队故事与协作日常。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "白榆诊所",
+  "url": "https://www.baiyu-clinic.example",
+  "description": "以医生与他的五个护士为核心的社区诊所护理团队。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "streetAddress": "文澜路 18 号"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#144f4c;
+  --brand-light:#e3f2f0;
+  --accent:#e8833a;
+  --accent-soft:#fdeee1;
+  --ink:#1c2b2a;
+  --muted:#5b6f6d;
+  --line:#d7e3e1;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,79,76,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1120px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,251,250,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.32rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#2fa39c);color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;flex:none}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;
+}
+.site-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{display:block;padding:.4rem .7rem;border-radius:8px;font-weight:600;color:var(--muted);font-size:.95rem}
+.site-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.site-nav a:active{background:var(--brand);color:#fff}
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 88% 12%, rgba(31,111,107,.18), transparent 46%),
+    radial-gradient(circle at 6% 92%, rgba(232,131,58,.16), transparent 42%),
+    linear-gradient(180deg,#ffffff, var(--bg));
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:1px;color:var(--brand);background:var(--brand-light);padding:.28rem .72rem;border-radius:999px;margin-bottom:.9rem}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.3;margin:0 0 1rem;color:var(--brand-dark)}
+h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--muted);font-size:1.02rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.68rem 1.4rem;
+  font-weight:700;border:1px solid transparent;transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,107,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;border-top:1px dashed var(--line);padding-top:1.1rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.55rem .9rem;font-size:.86rem;font-weight:700;color:var(--brand-dark);
+  box-shadow:0 6px 18px rgba(0,0,0,.12);
+}
+/* Sections */
+section{padding:2.9rem 0}
+.section-head{max-width:760px;margin-bottom:1.9rem}
+.kicker{font-size:.84rem;font-weight:700;letter-spacing:1.5px;color:var(--brand);text-transform:uppercase}
+h2{font-size:clamp(1.4rem,3vw,2rem);margin:.35rem 0 .7rem;color:var(--brand-dark);line-height:1.35}
+h3{font-size:1.12rem;margin:.2rem 0 .5rem;color:var(--ink)}
+.section-head p{color:var(--muted);margin:0}
+/* Team cards */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfe0dc}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.2rem}
+.role{display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:.18rem .6rem;border-radius:999px;margin-bottom:.45rem}
+.card-body p{color:var(--muted);font-size:.93rem;margin:.3rem 0 .9rem}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.like-btn{
+  background:var(--brand-light);color:var(--brand-dark);border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .75rem;font-size:.84rem;font-weight:700;display:inline-flex;gap:.35rem;align-items:center;
+  transition:background .2s ease, color .2s ease, transform .15s ease;
+}
+.like-btn:hover{transform:translateY(-1px)}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--muted);border-radius:999px;
+  padding:.4rem .95rem;font-size:.9rem;font-weight:600;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{margin-left:auto;position:relative;flex:1 1 220px;max-width:280px}
+.search-wrap input{
+  width:100%;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.9rem;
+}
+.search-wrap input:focus{border-color:var(--brand)}
+/* Stories / journal */
+.journal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.article-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;display:flex;flex-direction:column;transition:transform .25s ease, box-shadow .25s ease}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article-card .tag{font-size:.78rem;font-weight:700;color:var(--brand);background:var(--brand-light);padding:.16rem .55rem;border-radius:6px;align-self:flex-start;margin-bottom:.6rem}
+.article-card p{color:var(--muted);font-size:.94rem;flex:1}
+.article-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem;border-top:1px dashed var(--line);padding-top:.8rem;font-size:.84rem;color:var(--muted)}
+.link-btn{background:none;border:none;color:var(--brand);font-weight:700;font-size:.85rem;padding:0}
+.link-btn:hover{text-decoration:underline}
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),#bfe0dc)}
+.timeline li{position:relative;padding:0 0 1.4rem 2.6rem}
+.timeline li::before{content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.timeline h3{margin:.15rem 0 .3rem}
+.timeline p{margin:0;color:var(--muted);font-size:.95rem}
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:860px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.1rem 1.1rem;transition:border-color .2s ease}
+details[open]{border-color:#bfe0dc;box-shadow:0 6px 18px rgba(20,79,76,.07)}
+summary{cursor:pointer;font-weight:700;padding:.85rem 0;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--accent);font-weight:800;transition:transform .2s ease}
+details[open] summary::after{content:"−";transform:rotate(0deg)}
+details p{color:var(--muted);margin:0 0 .95rem;font-size:.95rem}
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#2b8f89);
+  color:#fff;border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center;
+  box-shadow:0 16px 40px rgba(31,111,107,.28);
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:rgba(255,255,255,.9);margin:0 0 1.1rem}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.12)}
+.cta-panel{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:1.1rem 1.2rem}
+.cta-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:.92rem}
+.cta-panel li{display:flex;gap:.5rem;align-items:flex-start}
+.cta-panel li::before{content:"✓";color:#ffd9b8;font-weight:800}
+/* Footer */
+.site-footer{background:#123c3a;color:#cfe5e2;padding:2.4rem 0 1.4rem;margin-top:2.6rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:.2rem 0 .7rem}
+.site-footer p{font-size:.9rem;margin:0 0 .7rem;color:#a9c8c4}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#cfe5e2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#9fbfbb}
+/* Floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 20px rgba(31,111,107,.4);opacity:0;pointer-events:none;transition:opacity .25s ease, transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,18px);z-index:80;
+  background:#123c3a;color:#fff;padding:.62rem 1.15rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 10px 26px rgba(0,0,0,.24);opacity:0;pointer-events:none;transition:all .28s ease;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(12,40,38,.55);z-index:90;display:none;padding:1rem;
+  align-items:center;justify-content:center;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;max-height:86vh;overflow:auto;
+  padding:1.5rem 1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0;color:var(--brand-dark)}
+.modal p{color:var(--muted);font-size:.95rem}
+.modal-close{float:right;background:var(--brand-light);border:none;border-radius:50%;width:32px;height:32px;font-size:1rem;color:var(--brand-dark);font-weight:800}
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .site-header .header-inner{padding:.55rem 0}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .site-nav{display:none;width:100%;padding-bottom:.7rem}
+  .site-nav.open{display:block}
+  .header-inner{flex-wrap:wrap}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.6rem .8rem;background:#fff;border:1px solid var(--line)}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .search-wrap{margin-left:0;max-width:none;flex:1 1 100%}
+  .hero{padding:2.2rem 0 1.8rem}
+  .cta{padding:1.5rem}
+  .hero-stats{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">榆</span>医生与他的五个护士</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#team">五个护士</a></li>
+        <li><a href="#stories">协作故事</a></li>
+        <li><a href="#day">一天流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">到店预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">白榆诊所 · 护理团队专栏</span>
+        <h1>医生与他的五个护士：<em>一间诊所</em>的默契日常</h1>
+        <p>在白榆诊所，主治医生沈守一与他的五个护士一起工作，从清晨的第一句问候到傍晚的最后一通随访电话，把“医生与他的五个护士”这四个字写成一份可以被患者信任的秩序。五个岗位、五种节奏，却共享同一套核对与交接标准。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#team">认识五个护士</a>
+          <a class="btn btn-ghost" href="#day">看一天怎么运转</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>5 人</b><span>护理团队固定编制</span></div>
+          <div class="stat"><b>12 年</b><span>沈医生执业年限</span></div>
+          <div class="stat"><b>98.6%</b><span>年度随访完成率</span></div>
+          <div class="stat"><b>0 遗漏</b><span>交接班核对记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1000&q=70" alt="白榆诊所里医生与他的五个护士在诊室走廊交流护理安排" loading="eager" width="1000" height="750">
+        <figcaption class="hero-badge">医生与他的五个护士 · 交接班现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">THE TEAM</span>
+        <h2>医生与他的五个护士，各自守着一道关口</h2>
+        <p>这支团队不是“一个医生加五个帮手”，而是五个明确的岗位职责。排班表上每个人的名字后面都跟着一句岗位说明，患者进门后看到的第一张表单，也是按这五个位置来分流。点击卡片右下角的爱心，可以为让你安心的那一环点个赞。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="护士岗位筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="pre">诊前准备</button>
+        <button class="chip" data-filter="op">治疗配合</button>
+        <button class="chip" data-filter="post">术后随访</button>
+        <div class="search-wrap">
+          <label for="teamSearch" class="skip">搜索护士</label>
+          <input id="teamSearch" type="search" placeholder="搜索护士姓名或职责…" autocomplete="off">
+        </div>
+      </div>
+      <div class="team-grid" id="teamGrid">
+        <article class="card" data-cat="pre" data-key="陈知夏 分诊 预约 接待">
+          <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=640&q=70" alt="护士陈知夏在前台为患者核对预约信息与分诊单" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <span class="role">诊前准备</span>
+            <h3>陈知夏 · 分诊与预约护士</h3>
+            <p>她负责把“今天谁来、为什么来、需要多久”排清楚。患者进门第一眼看到的表格、候诊顺序、药品与耗材的当日清点，都由她经手，也是医生与他的五个护士里最早到岗的一位。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="陈知夏">♥ <span>24</span></button>
+              <span style="font-size:.8rem;color:var(--muted)">在岗 7 年</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="op" data-key="林岐 治疗 配合 器械">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=640&q=70" alt="治疗配合护士林岐在器械台清点无菌器械" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <span class="role">治疗配合</span>
+            <h3>林岐 · 治疗室配合护士</h3>
+            <p>沈医生伸手之前，林岐已经把器械递到正确的位置。她与医生的配合讲究“提前半步”，无菌台、器械编号、耗材批次，她习惯在每台操作前口头复述一遍，确认无误后才开始。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="林岐">♥ <span>31</span></button>
+              <span style="font-size:.8rem;color:var(--muted)">在岗 5 年</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="post" data-key="苏晚 随访 电话 回访">
+          <img src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?auto=format&fit=crop&w=640&q=70" alt="随访护士苏晚在办公桌前拨打患者回访电话" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <span class="role">术后随访</span>
+            <h3>苏晚 · 随访与电话回访护士</h3>
+            <p>她是患者离店后最常听到的声音。术后第 1 天、第 3 天、第 7 天的三个固定节点，她会问清用药、疼痛、恢复情况，并把异常及时汇报给医生，避免小问题拖成复诊。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="苏晚">♥ <span>27</span></button>
+              <span style="font-size:.8rem;color:var(--muted)">在岗 4 年</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pre" data-key="何仲 采血 化验 标本">
+          <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=640&q=70" alt="采血护士何仲在门诊采血台准备试管与标签" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <span class="role">诊前准备</span>
+            <h3>何仲 · 采血与标本护士</h3>
+            <p>采血窗口的安静，多半来自他的稳。贴签、核对姓名与项目、采集、封存、送检，每一步都留有时间戳。何仲常说，标本离开护士手里的那一刻，责任也没有结束。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="何仲">♥ <span>19</span></button>
+              <span style="font-size:.8rem;color:var(--muted)">在岗 6 年</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="op" data-key="许遥 健康宣教 用药 指导">
+          <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=640&q=70" alt="健康宣教护士许遥向患者演示药品使用方法" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <span class="role">治疗配合</span>
+            <h3>许遥 · 健康宣教护士</h3>
+            <p>医生说完的要点，她会换一种更容易记的方式再说一遍：什么时候吃、吃几粒、哪些反应需要立刻回来。她把宣教卡片按病种分类，医生与他的五个护士之间的沟通，最后都落到这张卡片上。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="许遥">♥ <span>22</span></button>
+              <span style="font-size:.8rem;color:var(--muted)">在岗 3 年</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="searchHint" style="display:none;margin-top:1rem;color:var(--accent);font-weight:700"></p>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">STORIES</span>
+        <h2>五个护士与医生的协作故事</h2>
+        <p>医生与他的五个护士之间的默契，很多并不发生在诊室里。下面四则记录来自诊所内部的交接与复盘，讲的都是具体的人和具体的动作。</p>
+      </div>
+      <div class="journal-grid">
+        <article class="article-card">
+          <span class="tag">交接班</span>
+          <h3>一句“复核过了”，换来整天的放心</h3>
+          <p>林岐习惯在每台操作前把器械编号念给沈医生听。有一次她发现编号与医生手里的图谱不一致，当场叫停；重新核对后发现是备货批次换了包装。那次之后，诊所把器械上墙排序，医生与他的五个护士一起在流程表上签了字。</p>
+          <div class="article-meta">
+            <span>2026 年 11 月 · 沈医生</span>
+            <button class="link-btn" data-copy="https://www.baiyu-clinic.example/doctor-five-nurses#stories">复制本页链接</button>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <span class="tag">随访电话</span>
+          <h3>第 7 天的一通电话，改了一次复诊安排</h3>
+          <p>苏晚在第 7 天随访时听出患者说话时呼吸变浅，反复追问后得知夜里咳嗽明显增多。她当场把情况报给沈医生，复诊从下周提前到当天下午。沈医生说，这通电话的价值在于“让医生提前看到还没发生的事”。</p>
+          <div class="article-meta">
+            <span>2026 年 10 月 · 苏晚</span>
+            <button class="link-btn" data-copy="https://www.baiyu-clinic.example/doctor-five-nurses#stories">复制本页链接</button>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <span class="tag">前台分流</span>
+          <h3>候诊区里最忙的一张纸</h3>
+          <p>陈知夏每天第一批到位，把当天预约按项目、时长、注意事项排成一张纸贴在分诊台后。医生与他的五个护士里，只有她能凭一张纸回答“还要等多久”。她说，回答清楚，患者就不焦虑。</p>
+          <div class="article-meta">
+            <span>2026 年 9 月 · 陈知夏</span>
+            <button class="link-btn" data-copy="https://www.baiyu-clinic.example/doctor-five-nurses#stories">复制本页链接</button>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <span class="tag">宣教复盘</span>
+          <h3>把医生的话，翻译成生活里的话</h3>
+          <p>许遥发现不少患者记不住药物名称，于是把宣教卡片改成“早上吃、饭前吃、吃完漱口”这样的句式。沈医生看过卡片后，把其中两条改回医学表述，并在旁边注明原因，医生与他的五个护士就这样把专业和生活接在一起。</p>
+          <div class="article-meta">
+            <span>2026 年 8 月 · 许遥</span>
+            <button class="link-btn" data-copy="https://www.baiyu-clinic.example/doctor-five-nurses#stories">复制本页链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="day">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">A DAY</span>
+        <h2>从 7:40 到 18:30：医生与他的五个护士的一天</h2>
+        <p>把一天拆成时间轴，能更清楚地看到分工怎样衔接。到店前请留意最后一项，那也是护士们最看重的收尾工作。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>07:40</time>
+          <h3>开诊前清点</h3>
+          <p>陈知夏核对当日预约与耗材，何仲准备采血材料并检查冷链设备，林岐整理治疗室无菌台。三人先看一遍医生与他的五个护士共用的交接板，再把异常写进备注栏。</p>
+        </li>
+        <li>
+          <time>08:30</time>
+          <h3>首批患者分诊</h3>
+          <p>候诊区按项目分流，采血、复诊、治疗依次叫号。护士们在叫号同时完成身份与项目双重确认，避免同名同姓带来的错位。</p>
+        </li>
+        <li>
+          <time>10:00</time>
+          <h3>治疗高峰配合</h3>
+          <p>沈医生进入治疗室后，林岐负责器械传递与记录，许遥负责门口节奏与患者安抚，让诊室内的声音保持在可交流的范围。</p>
+        </li>
+        <li>
+          <time>13:30</time>
+          <h3>医嘱复核与宣教</h3>
+          <p>医生与他的五个护士利用午间二十分钟做一次短会，复核上午医嘱，梳理需要注意的患者，许遥会同步更新宣教要点。</p>
+        </li>
+        <li>
+          <time>16:00</time>
+          <h3>随访电话集中时段</h3>
+          <p>苏晚按术后第 1、3、7 天三个节点拨打电话，把需要回诊的患者登记在次日预约表上，并提醒陈知夏预留号源。</p>
+        </li>
+        <li>
+          <time>18:30</time>
+          <h3>交接与收尾</h3>
+          <p>治疗室复位、器械登记、当日记录归档。医生与他的五个护士在交接板上共同签字，第二天最早到岗的人再看一遍，形成闭环。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于这支护理团队的常见问题</h2>
+        <p>以下回答整理自到店咨询中出现频率最高的问题，涉及就诊流程、随访与隐私保护。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>为什么是五个护士，而不是更多？</summary>
+          <p>五个岗位分别对应诊前、诊中、诊后三个环节，人数与诊所日均接诊量匹配。医生与他的五个护士的固定配置，让每个环节都有明确责任人，交接时不需要额外解释“这件事归谁”。</p>
+        </details>
+        <details>
+          <summary>随访电话一定是护士打吗？可以改成微信吗？</summary>
+          <p>随访原则上由苏晚负责，固定电话回访便于一次问全症状并记录在案。若患者明确表示更习惯文字沟通，可在首次随访后申请改为文字方式，但关键节点仍会电话确认。</p>
+        </details>
+        <details>
+          <summary>采血和化验的标本会在诊所保存多久？</summary>
+          <p>标本按项目要求送检，诊所内不长期留存。何仲会在采集完成后对试管与标签逐项核对并记录时间戳，送检后由检测机构按规范处理，患者可在复诊时查询报告。</p>
+        </details>
+        <details>
+          <summary>宣教卡片可以带回家吗？</summary>
+          <p>可以。许遥为不同病种准备了纸质卡片，内容包含用药时间、注意事项和需要立即回诊的信号。卡片同时保留医生的原始医嘱表述，方便家人协助提醒。</p>
+        </details>
+        <details>
+          <summary>如果临时想改预约时间，找谁最快？</summary>
+          <p>请直接联系分诊台，由陈知夏统一调整当日号源与治疗排期。为减少其他患者的等待，建议至少提前一天告知，医生与他的五个护士会据此重排当天的准备顺序。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>到白榆诊所，见一见这支护理团队</h2>
+          <p>医生与他的五个护士每天都在同一间诊所里协作。提前说明就诊项目，我们会为你准备对应的分诊表与宣教卡片，让这次就诊更从容。</p>
+          <a class="btn btn-ghost" href="tel:4000000000">电话咨询：400-000-0000</a>
+        </div>
+        <div class="cta-panel">
+          <ul>
+            <li>地址：文澜路 18 号白榆诊所</li>
+            <li>门诊时间：周一至周日 08:30–18:30</li>
+            <li>采血服务：每日 08:00–11:00</li>
+            <li>随访时段：每日 16:00 起</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>医生与他的五个护士</h3>
+        <p>白榆诊所的护理团队专栏。我们用具体的分工、清晰的交接和稳定的随访，把医生与他的五个护士的日常记录下来，也把每一次就诊的准备做得更细。</p>
+        <p>本站内容用于介绍团队工作方式与就诊流程，具体诊疗方案以医生面诊为准。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#team">五个护士</a></li>
+          <li><a href="#stories">协作故事</a></li>
+          <li><a href="#day">一天流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#contact">到店预约</a></li>
+          <li><a href="#faq">就诊疑问</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 白榆诊所 · 医生与他的五个护士</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">已为你复制链接</h3>
+    <p>当前页面的链接已经写入剪贴板，可以直接发给需要预约或复诊的家人。<br><strong id="modalLink"></strong></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  // 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(span.textContent, 10) || 0;
+      span.textContent = liked ? n + 1 : (n > 0 ? n - 1 : 0);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为' + btn.dataset.like + '点赞' : '已取消点赞');
+    });
+  });
+
+  // 岗位筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#teamGrid .card'));
+  var search = document.getElementById('teamSearch');
+  var hint = document.getElementById('searchHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(q && visible === 0){
+      hint.style.display = 'block';
+      hint.textContent = '没有找到与“' + search.value.trim() + '”相关的护士，试试“采血”“随访”或“宣教”。';
+    } else {
+      hint.style.display = 'none';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  // 复制链接 + 弹窗 + Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalLink = document.getElementById('modalLink');
+  var modalClose = document.getElementById('modalClose');
+  document.querySelectorAll('.link-btn[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.copy;
+      modalLink.textContent = url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          backdrop.classList.add('show');
+          showToast('链接已复制');
+        }).catch(function(){
+          backdrop.classList.add('show');
+          showToast('请手动复制链接');
+        });
+      } else {
+        backdrop.classList.add('show');
+        showToast('请手动复制链接');
+      }
+    });
+  });
+  modalClose.addEventListener('click', function(){ backdrop.classList.remove('show'); });
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) backdrop.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') backdrop.classList.remove('show');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
